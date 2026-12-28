@@ -2,7 +2,7 @@
 
 ## Publish with GitHub Pages
 1. Create a new repository on GitHub.
-2. Upload **every file in this folder**. There are no subfolders.
+2. Upload **everything inside this folder** (including `.nojekyll`), keeping the folders.
 3. Open **Settings → Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
 4. After a minute or two your app is at `https://YOUR-NAME.github.io/REPOSITORY-NAME/`.
 
